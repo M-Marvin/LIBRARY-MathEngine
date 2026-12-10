@@ -1,4 +1,4 @@
-package de.m_marvin.mathengine.operator;
+package de.m_marvin.mathengine.functional;
 
 /**
  * Helper interface to define single mathematical operators

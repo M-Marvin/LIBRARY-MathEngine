@@ -5,7 +5,7 @@ import de.m_marvin.metabuild.maven.types.Repository.Credentials;
 
 public class Buildfile extends JavaBuildScript {
 	
-	String version = "1.0-SNAPSHOT";
+	String version = "2.0-SNAPSHOT";
 	
 	@Override
 	public void init() {
@@ -24,10 +24,14 @@ public class Buildfile extends JavaBuildScript {
 	@Override
 	public void repositories() {
 		
+		dependencies.repository(Maven.mavenCentral());
+		
 	}
 	
 	@Override
 	public void dependencies() {
+		
+		dependencies.implementation("org.ow2.asm:asm:9.11.1");
 		
 	}
 	

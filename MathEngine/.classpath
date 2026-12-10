@@ -7,5 +7,6 @@
 			<attribute name="module" value="true"/>
 		</attributes>
 	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/marvi/.meta/files/rrp_e90dc4d7f843e0a3487618be8a2a3713/org/ow2/asm/asm/9.11.1/asm-9.11.1.jar" sourcepath="C:/Users/marvi/.meta/files/rrp_e90dc4d7f843e0a3487618be8a2a3713/org/ow2/asm/asm/9.11.1/asm-9.11.1-sources.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
